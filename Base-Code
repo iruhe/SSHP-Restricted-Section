@@ -64,31 +64,6 @@ div.own.user.module.group {
   background: transparent;
 }
 
-#main.system.docs.about.region,
-#main.system.docs.support.faq.index.region,
-#main.system.docs.support.faq.show.region,
-#main.system.docs.guideline.index.region,
-#main.system.docs.guideline.show.region,
-#main.system.docs.donate.region,
-#main.system.docs.site_map.region,
-#main.system.docs.diversity.region,
-#main.system.docs.tos.region,
-#main.system.docs.tos.tos-content.region,
-#main.system.docs.tos.tos-privacy.region,
-#main.system.docs.tos_faq.region,
-#main.system.docs.takedown.region,
-#main.system.support.abuse_reports.new.region,
-#main.system.support.feedbacks.new.region,
-#main.system.support.known_issues.index.region,
-#main.languages-index.region,
-#main.works-navigate.region {
-  border: 6px solid #dfd9ce;
-  background: #f4eee2;
-  border-radius: 8px;
-  padding-top: 2em;
-  margin: 3em 2em 2em 2em !important;
-}
-
 div#main {
   margin-top: 1.5em;
 }
@@ -96,27 +71,6 @@ div#main {
 div#intro.module,
 div#faq.module {
   margin-bottom: 2em;
-}
-
-div#main.users-show.dashboard.region,
-div#main.profile-show.dashboard.region,
-div#main.preferences-index.dashboard.region,
-div#main.skins-index.dashboard.region,
-div#main.works-index.dashboard.region,
-div#main.works-drafts.dashboard.region,
-div#main.works-series.dashboard.region,
-div#main.bookmarks-index.dashboard.filtered.region,
-div#main.collections-index.dashboard.filtered.region,
-div#main.inbox-show.dashboard.region,
-div#main.stats-index.dashboard.region,
-div#main.readings-index.dashboard.reigon,
-div#main.subscriptions-index.dashboard.region,
-div#main.challenge_signups-index.dashboard.region,
-div#main.challenge_assignments-index.dashboard.region,
-div#main.challenge_claims-index.dashboard.region,
-div#main.related_works-index.dashboard.region,
-div#main.gifts-index.dashboard.region {
-  margin-top: .5em;
 }
 
 dd.required p {
