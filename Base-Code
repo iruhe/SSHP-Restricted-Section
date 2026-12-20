@@ -2084,8 +2084,8 @@ p.kudos {
   margin-left: 20px;
   margin-right: 20px;
   padding-left: 96px;
-  background: url("https://64.media.tumblr.com/f908093f028ad9cbf3622217e8e7ec80/e2c8c7082f23bd41-bc/s250x400/8dcbf34c12bb7b23e83a5a5b031cc4f153a15138.gif");
-  background-size: 86px 108px;
+  background: url("https://64.media.tumblr.com/f805a1a6f9366265b25be84dbc38dcb5/e2c8c7082f23bd41-aa/s250x400/119cee89ae0b9eb925e728d29517c9b51f37a9da.gif");
+  background-size: auto 108px;
   background-position: left center;
   background-repeat: no-repeat;
   min-height: 108px;
