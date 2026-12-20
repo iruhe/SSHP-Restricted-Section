@@ -2083,9 +2083,9 @@ div.chapter.preface.group h3.title {
 p.kudos {
   margin-left: 20px;
   margin-right: 20px;
-  padding-left: 96px;
+  padding-left: 98px;
   background: url("https://64.media.tumblr.com/dc34f14c084cbf6bde647a86ac9019e2/e2c8c7082f23bd41-1b/s250x400/731b43373b255d6cdfbe22e635f4257a29fa01ed.gif");
-  background-size: auto 108px;
+  background-size: 88px 108px;
   background-position: left center;
   background-repeat: no-repeat;
   min-height: 108px;
