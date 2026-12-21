@@ -1060,42 +1060,42 @@ a.tag:hover {
 }
 
 .warnings .tag {
-  background: rgba(253, 177, 184, .4);
+  background: #f8d6d1;
   color: #280000 !important;
 }
 
 .warnings a.tag:hover {
-  background: rgba(253, 177, 184, .5);
+  background: #f9cfcd;
   color: #280000 !important;
 }
 
 .relationships .tag {
-  background: linear-gradient(135deg, rgba(253, 177, 184, .4), rgba(249, 208, 170, .4), rgba(238, 243, 163, .4));
+  background: linear-gradient(135deg, #f8d6d1, #f6e2cc, #f2f0c9);
   color: #280000 !important;
 }
 
 .relationships a.tag:hover {
-  background: linear-gradient(135deg, rgba(238, 243, 163, .5), rgba(249, 208, 170, .5), rgba(253, 177, 184, .5));
+  background: linear-gradient(135deg, #f1f1c2, #f7dfc6, #f9cfcd);
   color: #280000 !important;
 }
 
 .characters .tag {
-  background: linear-gradient(135deg, rgba(238, 243, 163, .4), rgba(181, 218, 154, .4), rgba(170, 213, 219, .4));
+  background: linear-gradient(135deg, #f2f0c9, #dbe6c5, #d6e4df);
   color: #280000 !important;
 }
 
 .characters a.tag:hover {
-  background: linear-gradient(135deg, rgba(170, 213, 219, .5), rgba(181, 218, 154, .5), rgba(238, 243, 163, .5));
+  background: linear-gradient(135deg, #d4e4be, #d4e4be, #f1f1c2);
   color: #280000 !important;
 }
 
 .freeforms .tag {
-  background: linear-gradient(135deg, rgba(170, 213, 219, .4), rgba(226, 198, 223, .4));
+  background: linear-gradient(135deg, #d6e4df, #eddee1);
   color: #280000 !important;
 }
 
 .freeforms a.tag:hover {
-  background: linear-gradient(135deg, rgba(226, 198, 223, .5), rgba(170, 213, 219, .5));
+  background: linear-gradient(135deg, #ebdae0, #cfe1de);
   color: #280000 !important;
 }
 
@@ -1105,72 +1105,72 @@ a[data-remote="true"]) li::after {
 }
 
 .work .rating a.tag {
-  background: rgba(207, 200, 190, .4);
+  background: #e5dfd4;
   color: #280000 !important;
 }
 
 .work .rating a.tag:hover {
-  background: rgba(207, 200, 190, .5);
+  background: #e1dbd0;
   color: #280000 !important;
 }
 
 .work .warning a.tag {
-  background: rgba(253, 177, 184, .4);
+  background: #f8d6d1;
   color: #280000 !important;
 }
 
 .work .warning a.tag:hover {
-  background: rgba(253, 177, 184, .5);
+  background: #f9cfcd;
   color: #280000 !important;
 }
 
 .work .category a.tag {
-  background: rgba(207, 200, 190, .4);
+  background: #e5dfd4;
   color: #280000 !important;
 }
 
 .work .category a.tag:hover {
-  background: rgba(207, 200, 190, .5);
+  background: #e1dbd0;
   color: #280000 !important;
 }
 
 .work .fandom a.tag {
-  background: rgba(207, 200, 190, .4);
+  background: #e5dfd4;
   color: #280000 !important;
 }
 
 .work .fandom a.tag:hover {
-  background: rgba(207, 200, 190, .5);
+  background: #e1dbd0;
   color: #280000 !important;
 }
 
 .work .relationship a.tag {
-  background: linear-gradient(135deg, rgba(253, 177, 184, .4), rgba(249, 208, 170, .4), rgba(238, 243, 163, .4));
+  background: linear-gradient(135deg, #f8d6d1, #f6e2cc, #f2f0c9);
   color: #280000 !important;
 }
 
 .work .relationship a.tag:hover {
-  background: linear-gradient(135deg, rgba(238, 243, 163, .5), rgba(249, 208, 170, .5), rgba(253, 177, 184, .5));
+  background: linear-gradient(135deg, #f1f1c2, #f7dfc6, #f9cfcd);
   color: #280000 !important;
 }
 
 .work .character a.tag {
-  background: linear-gradient(135deg, rgba(238, 243, 163, .4), rgba(181, 218, 154, .4), rgba(170, 213, 219, .4));
+  background: linear-gradient(135deg, #f2f0c9, #dbe6c5, #d6e4df);
   color: #280000 !important;
 }
 
 .work .character a.tag:hover {
-  background: linear-gradient(135deg, rgba(170, 213, 219, .5), rgba(181, 218, 154, .5), rgba(238, 243, 163, .5));
+  background: linear-gradient(135deg, #d4e4be, #d4e4be, #f1f1c2);
   color: #280000 !important;
 }
 
 .work .freeform a.tag {
-  background: linear-gradient(135deg, rgba(170, 213, 219, .4), rgba(226, 198, 223, .4));
+  background: linear-gradient(135deg, #d6e4df, #eddee1);
   color: #280000 !important;
 }
 
 .work .freeform a.tag:hover {
-  background: linear-gradient(135deg, rgba(226, 198, 223, .5), rgba(170, 213, 219, .5));
+  background: linear-gradient(135deg, #ebdae0, #cfe1de);
   color: #280000 !important;
 }
 
@@ -1191,10 +1191,10 @@ li.own.work.blurb,
 li.blurb {
   border-radius: 8px;
   border: 6px solid #dfd9ce;
+  background: #f4eee2;
   box-shadow: none;
   padding: 2em;
   margin-bottom: 1em;
-  background: #f4eee2;
 }
 
 li.blurb .summary {
@@ -1339,7 +1339,7 @@ div.draft.chapter {
 }
 
 div.draft.work div.wrapper {
-  background: url("https://64.media.tumblr.com/51d69e7b86881eaf1784032975eb011d/c5084503a09efd46-5d/s400x600/bc90b66da31c5974d156454f89b43d687107b354.png") #f7f1e5;
+  background: url("https://64.media.tumblr.com/51d69e7b86881eaf1784032975eb011d/c5084503a09efd46-5d/s400x600/bc90b66da31c5974d156454f89b43d687107b354.png") #f4eee2;
   background-size: 110px auto;
   background-position-x: right;
   background-position-y: top;
