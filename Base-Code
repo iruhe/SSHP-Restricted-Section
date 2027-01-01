@@ -1191,10 +1191,14 @@ li.own.work.blurb,
 li.blurb {
   border-radius: 8px;
   border: 6px solid #dfd9ce;
-  background: #f4eee2;
   box-shadow: none;
   padding: 2em;
   margin-bottom: 1em;
+  background: url("https://64.media.tumblr.com/89724710be466e9542a8f2566eb05755/c5084503a09efd46-13/s250x400/57fa308c91d34b4dc7453229db73a00bbe63467a.png") #f4eee2;
+  background-size: 60px auto;
+  background-position-x: left;
+  background-position-y: top;
+  background-repeat: no-repeat;
 }
 
 li.blurb .summary {
